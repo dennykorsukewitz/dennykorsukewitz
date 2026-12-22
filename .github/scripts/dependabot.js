@@ -26,7 +26,7 @@ const filesToUpdate = [
     { repo: 'dennykorsukewitz/VSCode-MyPlayground', path: '.github/dependabot/dependabot.npm.yml' },
     { repo: 'dennykorsukewitz/VSCode-QuoteWithMarker', path: '.github/dependabot/dependabot.npm.yml' },
     { repo: 'dennykorsukewitz/VSCode-RainbowColors', path: '.github/dependabot/dependabot.npm.yml' },
-    { repo: 'dennykorsukewitz/VSCode-Znuny', path: '.github/dependabot/dependabot.npm.yml' },
+    { repo: 'dennykorsukewitz/VSCode-Znuny', path: '.github/dependabot/dependabot.npm-typescript.yml' },
 ];
 
 async function updateDependabot() {
